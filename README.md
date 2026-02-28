@@ -57,9 +57,12 @@ El script automatiza un ataque de **Man-in-the-Middle (MITM)** mediante el enven
 * **Código Fuente:**
 <img width="658" height="385" alt="image" src="https://github.com/user-attachments/assets/43e2bf16-f0a4-4b5b-841f-7c8e1db5ed2c" />
 <img width="658" height="239" alt="image" src="https://github.com/user-attachments/assets/cc673596-3537-4c0c-8734-31c2b662c327" />
+
 * **Ejecución del Ataque:**
 <img width="364" height="95" alt="image" src="https://github.com/user-attachments/assets/a1888501-9c19-43d0-b29f-67a0b4078b5d" />
+
 * **Maquina Victima siendo spoofed:**
 * <img width="560" height="305" alt="image" src="https://github.com/user-attachments/assets/68a5f1a9-0cfd-4876-b24e-b6682548165e" />
+
 * **Paquetes siendo reenviados desde maquina atacante:**
 * <img width="506" height="387" alt="image" src="https://github.com/user-attachments/assets/378cf6d5-a8ef-4b2c-9fe3-d602e78d39bb" />
